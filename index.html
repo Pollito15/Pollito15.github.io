@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Tienda Electrodomésticos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>ElectroHogar</h1>
+    <nav>
+      <ul>
+        <li><a href="#" onclick="mostrarSeccion('inicio')">Inicio</a></li>
+        <li><a href="#" onclick="mostrarSeccion('productos')">Productos</a></li>
+        <li><a href="#" onclick="mostrarSeccion('contacto')">Contáctenos</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="inicio" class="seccion">
+      <h2>Bienvenido a ElectroHogar</h2>
+      <p>Tu tienda de confianza para electrodomésticos de calidad. ¡Encuentra las mejores marcas y precios aquí!</p>
+      <img src="https://cdn.pixabay.com/photo/2017/01/22/19/20/washing-machine-2004480_960_720.jpg" alt="Electrodomésticos" class="banner">
+    </section>
+
+    <section id="productos" class="seccion" style="display: none;">
+      <h2>Productos Destacados</h2>
+      <div class="productos-grid">
+        <div class="producto">
+          <img src="https://cdn.pixabay.com/photo/2014/04/03/10/32/microwave-310181_960_720.png" alt="Microondas">
+          <h3>Microondas</h3>
+          <p>$250.000 COP</p>
+        </div>
+        <div class="producto">
+          <img src="https://cdn.pixabay.com/photo/2016/02/19/10/00/refrigerator-1201366_960_720.png" alt="Refrigerador">
+          <h3>Refrigerador</h3>
+          <p>$1.200.000 COP</p>
+        </div>
+        <div class="producto">
+          <img src="https://cdn.pixabay.com/photo/2013/07/12/14/36/washing-machine-148155_960_720.png" alt="Lavadora">
+          <h3>Lavadora</h3>
+          <p>$950.000 COP</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto" class="seccion" style="display: none;">
+      <h2>Contáctenos</h2>
+      <form id="formularioContacto" onsubmit="enviarFormulario(event)">
+        <input type="text" placeholder="Nombre" required>
+        <input type="email" placeholder="Correo electrónico" required>
+        <textarea placeholder="Mensaje" required></textarea>
+        <button type="submit">Enviar</button>
+      </form>
+      <p id="mensajeEnviado" style="display: none; color: green;">✅ Mensaje enviado correctamente.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 ElectroHogar. Todos los derechos reservados.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
